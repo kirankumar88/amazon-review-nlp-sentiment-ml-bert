@@ -58,6 +58,7 @@ The deployed Streamlit dashboard includes:
 - Model comparison information in sidebar
 - Interactive dashboard interface
 
+Link : https://amazon-review-nlp-sentiment-ml-bert-a3mnemhfvcubkp9wpgy2qi.streamlit.app/
 ------------------------------------------------------------
 
 PROJECT STRUCTURE
